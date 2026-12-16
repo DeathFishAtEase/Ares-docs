@@ -27,7 +27,7 @@ specific animations; namely those invoked by :tag:`InfDeathAnim`,
 :tag:`DeathAnims`, :tag:`InfantryExplode`, :tag:`FlamingInfantry`,
 :tag:`InfantryElectrocuted`, :tag:`InfantryHeadPop`, :tag:`InfantryNuked`,
 :tag:`InfantryVirus`, :tag:`InfantryMutate`, :tag:`InfantryBrute`, and map
-triggers. The default :tag:`MakeInfantryOwner` is :value:`invoker`, which
+triggers, as well as damage animations selected when a projectile detonates. The default :tag:`MakeInfantryOwner` is :value:`invoker`, which
 corresponds to a different player depending on the animation.
 
 
