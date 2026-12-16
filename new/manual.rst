@@ -78,8 +78,8 @@ guard mode by clicking. This prevents infantry with negative damage weapons to
 have deploy ability. :game:`Ares` adds a tag to turn this feature off.
 
 :tagdef:`[InfantryType]NoSelfGuardArea=boolean`
-  Whether infantry units with negative damage weapons get the guard area cursor
-  on themselves. If :value:`no`, the guard area cursor will not take precedence,
+  Whether infantry units with negative damage weapons are prevented from getting the guard area cursor
+  on themselves. If :value:`yes`, the guard area cursor will not take precedence,
   allowing other cursors like the deploy cursor to be shown. Defaults to
   :value:`no`.
 
