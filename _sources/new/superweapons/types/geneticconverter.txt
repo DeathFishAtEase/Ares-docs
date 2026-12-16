@@ -36,7 +36,7 @@ Genetic Mutator specific tags:
 
 [SuperWeapon]Mutate.Explosion=boolean
   Switches between two modes. If yes, the Genetic Mutator will cause an
-  explosion using SW.Warhad and SW.Damage without respecting any
+  explosion using SW.Warhead and SW.Damage without respecting any
   other Genetic Mutator specific tags. Otherwise all infantry units in range are
   damaged using SW.Warhead and SW.Damage, verses and immunities
   are respected. Defaults to [General]►MutateExplosion.
