@@ -44,7 +44,7 @@ From Airstrikes
   the designator will get the experience instead of the actual aircraft.
   Defaults to :value:`no`.
 :tagdef:`[TechnoType]Experience.AirstrikeModifier=float - multiplier`
-  If :tag:`Experience.FromAircraft=yes` is set on the designator of an airstrike
+  If :tag:`Experience.FromAirstrike=yes` is set on the designator of an airstrike
   (like Boris), the experience gain is multiplied by this value. Defaults to
   :value:`100%`.
 
