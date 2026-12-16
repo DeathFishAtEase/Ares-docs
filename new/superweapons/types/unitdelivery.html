@@ -95,12 +95,12 @@ area.</p>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►Deliver.Types=</span></code><span class="type definition"> (list of TechnoTypes)</span></span></dt>
 <dd>The list of units that will be delivered. This works for infantry, vehicles,
 aircraft and buildings.</dd>
-<dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►Deliver.Owner=</span></code><span class="type definition"> (enumeration invoker|neutral|special|civilian)</span></span></dt>
+<dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►Deliver.Owner=</span></code><span class="type definition"> (enumeration default|invoker|killer|victim|civilian|special|neutral|random)</span></span></dt>
 <dd>The country the delivered units will belong to. <cite>invoker</cite> is the player
 who fired the super weapon, <cite>civilian</cite> is the first country of the side
 named <cite>Civilian</cite>, <cite>special</cite> is the country named
 <cite>Special</cite> and <cite>neutral</cite> is the country named <cite>Neutral</cite>.
-Defaults to <cite>invoker</cite>.</dd>
+Because no separate killer or victim house is supplied, <cite>default</cite>, <cite>killer</cite>, <cite>victim</cite> and <cite>random</cite> also resolve to the firing player&#8217;s house. Defaults to <cite>default</cite>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►Deliver.BaseNormal=</span></code><span class="type definition"> (boolean)</span></span></dt>
 <dd>Whether other buildings can be built adjacent to buildings delivered using
 this super weapon. If <cite>yes</cite>, normal base space rules will apply. If set
