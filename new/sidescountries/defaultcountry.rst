@@ -13,7 +13,7 @@ AI and Base-Building
   Defaults to :tag:`[General]GDIPowerPlant` for the first side, to
   :tag:`[General]ThirdPowerPlant` for the third side, and to
   :tag:`[General]NodRegularPower` and :tag:`[General]NodAdvancedPower` for the
-  second side and all other sides.
+  second side. All other sides default to an empty list.
 
   .. note:: There has to be at least one building in this list that always
     satisfies prerequisites.
