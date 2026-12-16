@@ -69,13 +69,13 @@ amount of money they presently have.
   **NEW EFFECT** The fixed amount of credits that will be stolen from the enemy
   upon spying this enemy building. Defaults to :value:`0`.
 
-  If used together with :tag:`SpyEffect.StolenMoneyPercentage`, this defines the
-  maximum amount of money to steal.
+  If set to a positive value, this takes precedence over :tag:`SpyEffect.StolenMoneyPercentage`; the percentage is only used when this
+  is zero or negative.
 
-  .. quickstart:: If you want to express "Take three quarters of the enemy's
-    money, but no more than 10,000 credits", use both tags:
-    \ :tag:`SpyEffect.StolenMoneyPercentage=75%` and
-    \ :tag:`SpyEffect.StolenMoneyAmount=10000`.
+  .. quickstart:: If you want to steal a fixed amount of 10,000 credits, use
+    \ :tag:`SpyEffect.StolenMoneyAmount=10000`. To steal three quarters of the
+    enemy's money instead, use
+    \ :tag:`SpyEffect.StolenMoneyPercentage=75%`.
 
 
 
