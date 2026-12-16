@@ -49,7 +49,7 @@ Use WeaponType to control the properties of the upward flying animation
 (especially its Projectile). Ares respects the WeaponType
 for every nuke, it will not use the WeaponType of the first superweapon
 with Type=MultiMissile like Yuri's Revenge did. Also mind to set
-NukeMaker=yes on the WeaponType, otherwise the nuke will not come
+NukeMaker=yes on the warhead, otherwise the nuke will not come
 down again.
 
 Ares supports multiple buildings with NukeSilo=yes providing this
