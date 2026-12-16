@@ -20,8 +20,8 @@ of its health.
 
 [TechnoType]SelfHealing.Max=double - percentage
   The health level this object is restored to by self healing. The health will
-  be capped at this percentage of the object's Strength. If defined,
-  overrides the veterancy specific tags below. Defaults to 100%.
+  be capped at this percentage of the object's Strength. The veterancy specific tags below override this value if defined.
+  Defaults to 100%.
 
 [TechnoType]SelfHealing.RookieMax=double - percentage
 
@@ -34,7 +34,7 @@ of its health.
 
 [TechnoType]SelfHealing.Amount=integer - hitpoints
   The amount of hitpoints restored when self healing. Cannot be less than
-  0. If defined, overrides the veterancy specific tags below. Defaults
+  0. The veterancy specific tags below override this value if defined. Defaults
   to 1.
 
 [TechnoType]SelfHealing.RookieAmount=integer - hitpoints

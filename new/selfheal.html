@@ -89,8 +89,8 @@ of its health.</p>
 <span><code class="docutils literal"><span class="pre">[General]►RepairRate</span></code></span>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[TechnoType]►SelfHealing.Max=</span></code><span class="type definition"> (double - percentage)</span></span></dt>
 <dd>The health level this object is restored to by self healing. The health will
-be capped at this percentage of the object&#8217;s <span><code class="docutils literal"><span class="pre">Strength</span></code></span>. If defined,
-overrides the veterancy specific tags below. Defaults to <cite>100%</cite>.</dd>
+be capped at this percentage of the object&#8217;s <span><code class="docutils literal"><span class="pre">Strength</span></code></span>. The veterancy specific tags below override this value if defined.
+Defaults to <cite>100%</cite>.</dd>
 </dl>
 <p><span><code class="definition docutils literal"><span class="pre">[TechnoType]►SelfHealing.RookieMax=</span></code><span class="type definition"> (double - percentage)</span></span></p>
 <p><span><code class="definition docutils literal"><span class="pre">[TechnoType]►SelfHealing.VeteranMax=</span></code><span class="type definition"> (double - percentage)</span></span></p>
@@ -101,7 +101,7 @@ veterancy level. These settings are fully independent of each other. Defaults
 to <span><code class="docutils literal"><span class="pre">SelfHealing.Max</span></code></span>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[TechnoType]►SelfHealing.Amount=</span></code><span class="type definition"> (integer - hitpoints)</span></span></dt>
 <dd>The amount of hitpoints restored when self healing. Cannot be less than
-<cite>0</cite>. If defined, overrides the veterancy specific tags below. Defaults
+<cite>0</cite>. The veterancy specific tags below override this value if defined. Defaults
 to <cite>1</cite>.</dd>
 </dl>
 <p><span><code class="definition docutils literal"><span class="pre">[TechnoType]►SelfHealing.RookieAmount=</span></code><span class="type definition"> (integer - hitpoints)</span></span></p>
