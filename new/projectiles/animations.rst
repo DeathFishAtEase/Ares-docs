@@ -10,7 +10,7 @@ projectiles did not support being animated. :game:`Ares` adds support for this.
 :tagdef:`[Projectile]AnimLength=integer - frames`
   The number of frames the animation for each facing has. Playback speed is one
   frame every :tag:`AnimRate` frames. The animation is not guaranteed to play
-  from the first frame on. Defaults to :value:`1`.
+  from the first frame on. Defaults to :value:`0`.
 
   .. note:: \ :tag:`AnimRate` cannot be :value:`0`, or a division by zero will
     crash the game once a projectile of this type is fired.
