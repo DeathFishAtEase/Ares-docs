@@ -49,7 +49,7 @@ Use :tag:`WeaponType` to control the properties of the upward flying animation
 (especially its :tag:`Projectile`). :game:`Ares` respects the :tag:`WeaponType`
 for every nuke, it will not use the :tag:`WeaponType` of the first superweapon
 with :tag:`Type=MultiMissile` like :game:`Yuri's Revenge` did. Also mind to set
-:tag:`NukeMaker=yes` on the :tag:`WeaponType`, otherwise the nuke will not come
+:tag:`NukeMaker=yes` on the warhead, otherwise the nuke will not come
 down again.
 
 :game:`Ares` supports multiple buildings with :tag:`NukeSilo=yes` providing this
