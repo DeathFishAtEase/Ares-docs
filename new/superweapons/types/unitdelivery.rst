@@ -21,12 +21,12 @@ Unit Delivery specific tags:
 :tagdef:`[SuperWeapon]Deliver.Types=list of TechnoTypes`
   The list of units that will be delivered. This works for infantry, vehicles,
   aircraft and buildings.
-:tagdef:`[SuperWeapon]Deliver.Owner=enumeration invoker|neutral|special|civilian`
+:tagdef:`[SuperWeapon]Deliver.Owner=enumeration default|invoker|killer|victim|civilian|special|neutral|random`
   The country the delivered units will belong to. :value:`invoker` is the player
   who fired the super weapon, :value:`civilian` is the first country of the side
   named :value:`Civilian`, :value:`special` is the country named
   :value:`Special` and :value:`neutral` is the country named :value:`Neutral`.
-  Defaults to :value:`invoker`.
+  Because no separate killer or victim house is supplied, :value:`default`, :value:`killer`, :value:`victim` and :value:`random` also resolve to the firing player's house. Defaults to :value:`default`.
 :tagdef:`[SuperWeapon]Deliver.BaseNormal=boolean`
   Whether other buildings can be built adjacent to buildings delivered using
   this super weapon. If :value:`yes`, normal base space rules will apply. If set
