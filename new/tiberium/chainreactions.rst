@@ -66,10 +66,10 @@ Minimum Damage to Trigger :captiontag:`Explodes=yes`
 
 Overlay with :tag:`Explodes=yes` detonates when taking even the slightest amount
 of damage. With :game:`Ares` you can raise this limit so overlay only explodes
-if the damage is higher than a certain value.
+if the damage reaches at least a certain value.
 
 :tagdef:`[General]OverlayExplodeThreshold=integer`
-  Only if the damage to a cell is higher than this does an overlay with
+  Only if the damage to a cell is at least this much does an overlay with
   :tag:`Explodes=yes` explode. Below this value, the overlay stays intact.
   Defaults to :value:`0`.
 
