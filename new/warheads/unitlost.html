@@ -84,8 +84,8 @@ be considered killing, this message can be suppressed for a warhead.</p>
 <dl class="docutils">
 <dt><span><code class="definition docutils literal"><span class="pre">[Warhead]►UnitLost.Suppress=</span></code><span class="type definition"> (boolean)</span></span></dt>
 <dd>Whether units killed by this warhead should not play the Unit Lost EVA
-message. Damaging  units without killing them using this warhead will not
-silence the message. Defaults to <cite>no</cite>.</dd>
+message. Damaging a target with this warhead sets the suppression flag, so a
+later destruction, even by another source, is also silenced. Defaults to <cite>no</cite>.</dd>
 </dl>
 <div class="versionadded">
 <p><span class="versionmodified">New in version 0.C.</span></p>
