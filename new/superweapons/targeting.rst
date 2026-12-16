@@ -199,7 +199,7 @@ Define the way the AI selects eligible targets to fire the super weapon at.
   owned automatically fired super weapons. The default value depends on the
   :tag:`SW.AITargeting` setting. See the table below.
 
-:tagdef:`[SuperWeapon]SW.AIRequiresHouse=enumeration owner|allies|team|enemies|others|all`
+:tagdef:`[SuperWeapon]SW.AIRequiresHouse=enumeration none|owner|allies|team|enemies|others|all`
   Specifies which houses will be considered eligible by AI players or human
   owned automatically fired super weapons. The default value depends on the
   :tag:`SW.AITargeting` setting. See the table below.
