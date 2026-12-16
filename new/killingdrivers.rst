@@ -30,7 +30,7 @@ customized. See :ref:`wh-effects`.
   damaging the vehicle itself. The first passenger matching the vehicle's
   :tag:`Operator` is considered the driver. All other passengers will be
   ejected. Defaults to :value:`no`.
-:tagdef:`[Warhead]KillDriver.Owner=enumeration - civilian,special,neutral`
+:tagdef:`[Warhead]KillDriver.Owner=enumeration - invoker,killer,victim,civilian,special,neutral`
   Specifies the house the units are assigned to. Defaults to :value:`special`.
 :tagdef:`[Warhead]KillDriver.KillBelowPercent=float`
   Specifies the percentage of health a unit cannot exceed to have its driver
