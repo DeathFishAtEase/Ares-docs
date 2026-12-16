@@ -255,7 +255,7 @@ Sabotage
 
 [BuildingType]SpyEffect.SabotageDelay=integer - frames
   The number of frames after which the building will be demolished as if C4 had
-  been planted. If negative, [CombatDamage]►C4Delay is used. Use
+  been planted. If negative, [General]►C4Delay is used. Use
   0 to disable. Defaults to 0.
 
  0.E
