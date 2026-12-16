@@ -20,8 +20,8 @@ of its health.
 
 :tagdef:`[TechnoType]SelfHealing.Max=double - percentage`
   The health level this object is restored to by self healing. The health will
-  be capped at this percentage of the object's :tag:`Strength`. If defined,
-  overrides the veterancy specific tags below. Defaults to :value:`100%`.
+  be capped at this percentage of the object's :tag:`Strength`. The veterancy specific tags below override this value if defined.
+  Defaults to :value:`100%`.
 
 :tagdef:`[TechnoType]SelfHealing.RookieMax=double - percentage`
 
@@ -34,7 +34,7 @@ of its health.
 
 :tagdef:`[TechnoType]SelfHealing.Amount=integer - hitpoints`
   The amount of hitpoints restored when self healing. Cannot be less than
-  :value:`0`. If defined, overrides the veterancy specific tags below. Defaults
+  :value:`0`. The veterancy specific tags below override this value if defined. Defaults
   to :value:`1`.
 
 :tagdef:`[TechnoType]SelfHealing.RookieAmount=integer - hitpoints`
