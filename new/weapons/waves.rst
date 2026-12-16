@@ -55,16 +55,12 @@ approaching 255.
   The value added to the color component of the wave with respect to the
   original pixel color. Supports negative values to darken the wave.
   :value:`0,0,0` means no change by intensity. Default value is different
-  depending on the type of the wave. If :tag:`Wave.Color` is set, the default is
-  :value:`0,0,0`.
+  depending on the type of the wave, even if :tag:`Wave.Color` is set.
 :tagdef:`[Weapon]Wave.IsHouseColor=boolean`
   If this is set to :value:`yes` then the wave will be drawn in the firing
   unit's house color instead of the color specified by :tag:`Wave.Color`.
 
-Wave colors in :game:`Ares` default to the same values as the original game. The
-intensity default value is cleared to mimic the behavior of :game:`Ares` 1.0 and
-earlier, though. If this is not desired, set :tag:`Wave.Intensity` to the
-appropriate default value from the Defaults list.
+Wave colors in :game:`Ares` default to the same values as the original game.
 
   .. table:: Wave Color and Intensity Defaults
 
