@@ -16,7 +16,7 @@ current status.
   launched.
 :tagdef:`[SuperWeapon]Text.Charging=CSF label`
   Overlay displayed in case this super weapon has :tag:`UseChargeDrain=yes` set
-  and can be fired, but it isn't fully charged yet.
+  and is still charging.
 :tagdef:`[SuperWeapon]Text.Active=CSF label`
   Overlay displayed in case this super weapon has :tag:`UseChargeDrain=yes` set
   and is currently enabled and draining.
