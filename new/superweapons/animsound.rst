@@ -11,7 +11,7 @@ The default values depend on the super weapon's actual :tag:`Type`.
   The animation to display at the super weapon's target cell.
 :tagdef:`[SuperWeapon]SW.AnimationHeight=integer`
   How high above the target cell to display the animation.
-:tagdef:`[SuperWeapon]SW.AnimationVisibility=enumeration none|owner|allies|team|enemies|all`
+:tagdef:`[SuperWeapon]SW.AnimationVisibility=enumeration none|owner|allies|team|enemies|others|all`
   Defines who will see this animation.
 :tagdef:`[SuperWeapon]SW.Sound=sound`
   The sound to play at the super weapon's target cell.
