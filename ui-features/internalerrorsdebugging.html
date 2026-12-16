@@ -81,17 +81,16 @@
 been modified so as to output more information that is both relevant to mod
 authors, and also relevant to us, the developers, when debugging the changes and
 additions introduced by <span class="game docutils literal">Ares</span>.</p>
-<p><code class="file docutils literal"><span class="pre">except.txt</span></code> may include a timestamp in the filename to prevent an
-existing <code class="file docutils literal"><span class="pre">except.txt</span></code> file being overwritten.</p>
+<p><code class="file docutils literal"><span class="pre">except.txt</span></code> is saved in a timestamped subfolder of <code class="file docutils literal"><span class="pre">debug</span></code>
+called <code class="file docutils literal"><span class="pre">snapshot-YYYYMMDD-HHMMSS</span></code>.</p>
 <p><span class="game docutils literal">Ares</span> will give you the option to produce a crash dump file to assist in
-determining the cause of the error. This file will be stored in a Debug folder
-within the main game directory. Note that the crash dump file is very large and
-may only be readable by the <span class="game docutils literal">Ares</span> developers. Like <code class="file docutils literal"><span class="pre">except.txt</span></code>,
-this file will include a timestamp in the filename.</p>
+determining the cause of the error. This file will be stored as <code class="file docutils literal"><span class="pre">extcrashdump.dmp</span></code>
+in the same snapshot folder. Note that the crash dump file is very large and
+may only be readable by the <span class="game docutils literal">Ares</span> developers.</p>
 <p>If you have turned on debug logging (see <a class="reference internal" href="commandlinearguments.html"><em>Command Line Arguments</em></a> and <a class="reference internal" href="keyboardcommandshotkeys.html#debug-logging"><span>Debug Logging</span></a>)
-then the game will produce a <code class="file docutils literal"><span class="pre">debug.log</span></code> file in the aforementioned Debug
-folder. Like <code class="file docutils literal"><span class="pre">except.txt</span></code>, this file will include a timestamp in the
-filename. The log file may contain useful information for helping diagnose
+then the game will produce a <code class="file docutils literal"><span class="pre">debug.log</span></code> file in the <code class="file docutils literal"><span class="pre">debug</span></code>
+folder. A copy is saved as <code class="file docutils literal"><span class="pre">debug.YYYYMMDD-HHMMSS.log</span></code> when the log is closed.
+The log file may contain useful information for helping diagnose
 problems with your mod or <span class="game docutils literal">Ares</span> itself.</p>
 <p>In the event of an Internal Error, <span class="game docutils literal">Ares</span> can sometimes tell you what
 caused the error. For example:</p>
