@@ -150,14 +150,14 @@ enemy upon spying this enemy building. Defaults to <cite>0%</cite>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►SpyEffect.StolenMoneyAmount=</span></code><span class="type definition"> (integer - credits)</span></span></dt>
 <dd><p class="first"><strong>NEW EFFECT</strong> The fixed amount of credits that will be stolen from the enemy
 upon spying this enemy building. Defaults to <cite>0</cite>.</p>
-<p>If used together with <span><code class="docutils literal"><span class="pre">SpyEffect.StolenMoneyPercentage</span></code></span>, this defines the
-maximum amount of money to steal.</p>
+<p>If set to a positive value, this takes precedence over <span><code class="docutils literal"><span class="pre">SpyEffect.StolenMoneyPercentage</span></code></span>; the percentage is only used when this
+is zero or negative.</p>
 <div class="quickstart last admonition" id="quickstart-0">
 <p class="first admonition-title">Quickstart</p>
-<p class="last">If you want to express &#8220;Take three quarters of the enemy&#8217;s
-money, but no more than 10,000 credits&#8221;, use both tags:
-<span><code class="docutils literal"><span class="pre">SpyEffect.StolenMoneyPercentage=75%</span></code></span> and
-<span><code class="docutils literal"><span class="pre">SpyEffect.StolenMoneyAmount=10000</span></code></span>.</p>
+<p class="last">If you want to steal a fixed amount of 10,000 credits, use
+<span><code class="docutils literal"><span class="pre">SpyEffect.StolenMoneyAmount=10000</span></code></span>. To steal three quarters of the
+enemy&#8217;s money instead, use
+<span><code class="docutils literal"><span class="pre">SpyEffect.StolenMoneyPercentage=75%</span></code></span>.</p>
 </div>
 </dd>
 </dl>

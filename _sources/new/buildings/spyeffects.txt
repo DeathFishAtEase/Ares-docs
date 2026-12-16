@@ -69,13 +69,13 @@ amount of money they presently have.
   **NEW EFFECT** The fixed amount of credits that will be stolen from the enemy
   upon spying this enemy building. Defaults to 0.
 
-  If used together with SpyEffect.StolenMoneyPercentage, this defines the
-  maximum amount of money to steal.
+  If set to a positive value, this takes precedence over SpyEffect.StolenMoneyPercentage; the percentage is only used when this
+  is zero or negative.
 
-   If you want to express "Take three quarters of the enemy's
-    money, but no more than 10,000 credits", use both tags:
-    SpyEffect.StolenMoneyPercentage=75% and
-    SpyEffect.StolenMoneyAmount=10000.
+   If you want to steal a fixed amount of 10,000 credits, use
+    SpyEffect.StolenMoneyAmount=10000. To steal three quarters of the
+    enemy's money instead, use
+    SpyEffect.StolenMoneyPercentage=75%.
 
 
 
