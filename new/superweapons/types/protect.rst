@@ -29,7 +29,7 @@ Default values for general tags:
   for :value:`ForceShield`, to :value:`all` otherwise.
 :tagdef:`[SuperWeapon]SW.RequiresTarget=enumeration`
   Specifies which types the protection can be fired upon. Defaults to
-  :value:`buildings` for :value:`ForceShield`, to :value:`all` otherwise.
+  :value:`buildings` for :value:`ForceShield`, to :value:`none` (no restriction) otherwise.
 :tagdef:`[SuperWeapon]SW.RequiresHouse=enumeration`
   Defaults to :value:`team` for :value:`ForceShield`, to :value:`none`
   otherwise.
