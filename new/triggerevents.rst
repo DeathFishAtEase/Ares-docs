@@ -134,7 +134,7 @@ something.
 :value:`74,0,<house>` Abducts Something Of House: Triggers when an attached
 object abducts something of the specified house.
 
-These events are all incidental and non-persistent.
+These events are all incidental and persistent.
 
 When an object is abducted, event :value:`72` is triggered before :value:`71`
 and when abducting an object, :value:`74` is triggered before :value:`73`. This
