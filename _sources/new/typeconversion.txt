@@ -19,7 +19,7 @@ or a parasite weapon cannot gain such by changing the type.
 
 The following are fully supported:
 
-+ changing Strength will keep the units health the same
++ changing Strength will keep the unit's health percentage the same
 + changing Armor
 + Ammo is reduced if new type has less Ammo
 + Cloakable is applied again
