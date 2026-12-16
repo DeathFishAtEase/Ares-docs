@@ -156,7 +156,7 @@ passed on. Defaults to <cite>no</cite>.</dd>
 <dl class="docutils">
 <dt><span><code class="definition docutils literal"><span class="pre">[Warhead]►Malicious=</span></code><span class="type definition"> (boolean)</span></span></dt>
 <dd>Specifies whether or not EVA should notify an ore miner&#8217;s owner of an attack
-(<cite>EVA_OreMinerUnderAttack</cite>). No other EVA messages are suppressed. For
+(<cite>EVA_OreMinerUnderAttack</cite>). It also suppresses the building under attack notification. For
 example, if a warhead&#8217;s purpose is to spread ore dealing damage as a side
 effect only you can use <span><code class="docutils literal"><span class="pre">Malicious=no</span></code></span> to disable unreasonable EVA attack
 warnings for ore miners. EMP warheads also respect this setting. Defaults to
