@@ -25,7 +25,7 @@ Common Settings
 :tagdef:`[SuperWeapon]SW.ShowCameo=boolean`
   Sets whether this super weapon will appear in the side bar. This setting is
   ignored if :tag:`SW.AutoFire=no` is set. Defaults to :value:`yes`.
-:tagdef:`[SuperWeapon]SW.TimerVisibility=enumeration none|owner|allies|team|enemies|all`
+:tagdef:`[SuperWeapon]SW.TimerVisibility=enumeration none|owner|allies|team|enemies|others|all`
   Defines who can see the super weapon timer, if :tag:`ShowTimer=yes`. Observers
   are considered to be allied to all players. Defaults to :value:`all`.
 :tagdef:`[SuperWeapon]SW.Group=integer`
@@ -35,9 +35,9 @@ Common Settings
 Affected Targets
 ----------------
 
-:tagdef:`[SuperWeapon]SW.AffectsHouse=enumeration none|owner|allies|team|enemies|all`
+:tagdef:`[SuperWeapon]SW.AffectsHouse=enumeration none|owner|allies|team|enemies|others|all`
   Which houses items are affected by this super weapon. You can combine multiple
-  values by comma. :value:`team` equals :value:`owner,allies`, and :value:`all`
+  values by comma. :value:`team` equals :value:`owner,allies`, :value:`others` equals :value:`allies,enemies`, and :value:`all`
   equals :value:`owner,allies,enemies`. Defaults to :value:`team` for the Force
   Shield, to :value:`all` otherwise.
 :tagdef:`[SuperWeapon]SW.AffectsTarget=enumeration none|land|water|empty|infantry|units|buildings`
