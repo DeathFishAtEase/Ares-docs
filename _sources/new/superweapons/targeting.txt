@@ -344,7 +344,7 @@ preferred target type is set using map action 35, they are not checked.
 +++++++
 | Offensive        | infantry,units,buildings | enemies          | enemy                                         | none                   | yes       |
 +++++++
-| MultiMissile     | buildings                | none             | enemy                                         | offensive              | yes       |
+| MultiMissile     | buildings                | enemies          | enemy                                         | offensive              | yes       |
 +++++++
 | HunterSeeker     | N/A                               | N/A                       | enemy                                         | N/A                             | no        |
 +++++++
