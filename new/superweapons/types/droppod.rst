@@ -30,9 +30,9 @@ Default values for general tags:
 
 Drop Pod specific tags:
 
-:tagdef:`[SuperWeapon]DropPod.Types=list of InfantryTypes`
+:tagdef:`[SuperWeapon]DropPod.Types=list of TechnoTypes`
   The types to choose from. Each type has an equal chance of being selected. You
-  can add types more than once. Only infantry is supported. Defaults to
+  can add types more than once. Building types are not supported. Defaults to
   :tag:`[General]DropPodTypes`.
 :tagdef:`[SuperWeapon]DropPod.Veterancy=float`
   The veterancy level the units will start with, if they do not have a higher
