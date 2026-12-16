@@ -40,7 +40,7 @@ Affected Targets
   values by comma. team equals owner,allies, others equals allies,enemies, and all
   equals owner,allies,enemies. Defaults to team for the Force
   Shield, to all otherwise.
-[SuperWeapon]SW.AffectsTarget=enumeration none|land|water|empty|infantry|units|buildings
+[SuperWeapon]SW.AffectsTarget=enumeration none|land|water|empty|infantry|units|buildings|all
   Which items are allowed to be affected by this super weapon. You can combine
   multiple values by comma. If you don't specify either land or water, both will
   be allowed. If you don't specify any of the other values, everything can be
