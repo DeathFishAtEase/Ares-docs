@@ -28,7 +28,7 @@ you'll have to define the specific Color.Observer.* tags.
   (yellow).
 [UISettings]Color.X.Text=R,G,B
   The text color for certain types of controls. X can be one of
-  Button, Label (descriptions), List, Checkbox,
+  Button, Radio, Label (descriptions), List, Checkbox,
   Combobox (dropdown lists), Observer (dropdown lists in with
   Observer selected), Groupbox (frames), Slider, or Edit
   (text boxes). Defaults to 238,238,238 (light grey) for
