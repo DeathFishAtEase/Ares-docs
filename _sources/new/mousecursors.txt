@@ -70,21 +70,38 @@ cursor without also changing the original cursors.
 + TogglePower: used for the Toggle Power feature when toggling power
   is possible on a building. Defaults to Power.
 + NoTogglePower: used for the Toggle Power feature when toggling power
-  is not allowed. Defaults to Disallowed.
+  is not allowed. Defaults to CUR_3C (the disallowed cursor).
 + EngineerDamage: the cursor when an Engineer will not capture a
   building due to MultiEngineer being enabled. Defaults to Detonate.
 + InfantryHeal: the repair cursor on allied infantry. Defaults to
   355,1,0,-1,-1,Center,Middle.
 + UnitRepair: the repair cursor on allied units. Defaults to
   Repair.
-+ Tote: used for picking up Carryall cargo. Defaults to the blue move
-  cursor.
++ Tote: used for picking up Carryall cargo. Defaults to
+  CUR_36 (the blue move cursor).
 + TakeVehicle: used for VehicleThief and CanDrive on capturable
   vehicles. Defaults to the Enter.
 + Sabotage: used for Saboteur infantry on valid target buildings.
   Defaults to the Enter.
 + RepairTrench: used for Engineers on trench buildings to rebuild.
   Defaults to the Repair.
+
+ Some default cursor names do not describe their actual use in the
+  game:
+
+  + Repair (vanilla cursor index 33) is the cursor shown when an
+    Engineer hovers over a damaged building. EngineerRepair
+    (index 34) is the repair-mode cursor shown after activating the sidebar
+    repair button.
+  + Demolish (index 52) is the original C4/demolition cursor. The
+    Sabotage cursor above belongs to the Saboteur ability and defaults
+    to Enter; it is not the original SabotageCursor weapon flag.
+    Use Sabotage=Demolish to give Saboteurs the original C4 cursor
+    without changing Demolish itself.
+  + CUR_16, CUR_18, CUR_1D and similar names are
+    Ares's placeholder names for unnamed vanilla cursor slots; they are still
+    valid [MouseCursors]► keys and are included in the default cursor
+    list.
 
  The default cursors might change. Ares might add more special
   cursors to differentiate actions in a later version, change the defaults of

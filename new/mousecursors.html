@@ -145,15 +145,15 @@ cursor without also changing the original cursors.</p>
 <li><cite>TogglePower</cite>: used for the Toggle Power feature when toggling power
 is possible on a building. Defaults to <cite>Power</cite>.</li>
 <li><cite>NoTogglePower</cite>: used for the Toggle Power feature when toggling power
-is not allowed. Defaults to <cite>Disallowed</cite>.</li>
+is not allowed. Defaults to <cite>CUR_3C</cite> (the disallowed cursor).</li>
 <li><cite>EngineerDamage</cite>: the cursor when an Engineer will not capture a
 building due to MultiEngineer being enabled. Defaults to <cite>Detonate</cite>.</li>
 <li><cite>InfantryHeal</cite>: the repair cursor on allied infantry. Defaults to
 <cite>355,1,0,-1,-1,Center,Middle</cite>.</li>
 <li><cite>UnitRepair</cite>: the repair cursor on allied units. Defaults to
 <cite>Repair</cite>.</li>
-<li><cite>Tote</cite>: used for picking up Carryall cargo. Defaults to the blue move
-cursor.</li>
+<li><cite>Tote</cite>: used for picking up Carryall cargo. Defaults to
+<cite>CUR_36</cite> (the blue move cursor).</li>
 <li><cite>TakeVehicle</cite>: used for VehicleThief and CanDrive on capturable
 vehicles. Defaults to the <cite>Enter</cite>.</li>
 <li><cite>Sabotage</cite>: used for Saboteur infantry on valid target buildings.
@@ -161,6 +161,25 @@ Defaults to the <cite>Enter</cite>.</li>
 <li><cite>RepairTrench</cite>: used for Engineers on trench buildings to rebuild.
 Defaults to the <cite>Repair</cite>.</li>
 </ul>
+<div class="admonition note">
+<p class="first admonition-title">Note</p>
+<p>Some default cursor names do not describe their actual use in the game:</p>
+<ul class="simple">
+<li><cite>Repair</cite> (vanilla cursor index 33) is the cursor shown when an
+Engineer hovers over a damaged building. <cite>EngineerRepair</cite>
+(index 34) is the repair-mode cursor shown after activating the sidebar
+repair button.</li>
+<li><cite>Demolish</cite> (index 52) is the original C4/demolition cursor. The
+<cite>Sabotage</cite> cursor above belongs to the Saboteur ability and defaults
+to <cite>Enter</cite>; it is not the original <cite>SabotageCursor</cite> weapon flag.
+Use <cite>Sabotage=Demolish</cite> to give Saboteurs the original C4 cursor
+without changing <cite>Demolish</cite> itself.</li>
+<li><cite>CUR_16</cite>, <cite>CUR_18</cite>, <cite>CUR_1D</cite> and similar names are
+Ares&#8217;s placeholder names for unnamed vanilla cursor slots; they are still
+valid <span><code class="docutils literal"><span class="pre">[MouseCursors]</span></code></span> keys and are included in the default cursor
+list.</li>
+</ul>
+</div>
 <div class="admonition note">
 <p class="first admonition-title">Note</p>
 <p class="last">The default cursors might change. <span class="game docutils literal">Ares</span> might add more special
