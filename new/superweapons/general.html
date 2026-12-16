@@ -110,7 +110,7 @@ weapon&#8217;s target cell.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►SW.ShowCameo=</span></code><span class="type definition"> (boolean)</span></span></dt>
 <dd>Sets whether this super weapon will appear in the side bar. This setting is
 ignored if <span><code class="docutils literal"><span class="pre">SW.AutoFire=no</span></code></span> is set. Defaults to <cite>yes</cite>.</dd>
-<dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►SW.TimerVisibility=</span></code><span class="type definition"> (enumeration none|owner|allies|team|enemies|all)</span></span></dt>
+<dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►SW.TimerVisibility=</span></code><span class="type definition"> (enumeration none|owner|allies|team|enemies|others|all)</span></span></dt>
 <dd>Defines who can see the super weapon timer, if <span><code class="docutils literal"><span class="pre">ShowTimer=yes</span></code></span>. Observers
 are considered to be allied to all players. Defaults to <cite>all</cite>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►SW.Group=</span></code><span class="type definition"> (integer)</span></span></dt>
@@ -120,9 +120,9 @@ are considered to be allied to all players. Defaults to <cite>all</cite>.</dd>
 <div class="section" id="affected-targets">
 <h2>Affected Targets<a class="headerlink" href="#affected-targets" title="Permalink to this headline">¶</a></h2>
 <dl class="docutils">
-<dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►SW.AffectsHouse=</span></code><span class="type definition"> (enumeration none|owner|allies|team|enemies|all)</span></span></dt>
+<dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►SW.AffectsHouse=</span></code><span class="type definition"> (enumeration none|owner|allies|team|enemies|others|all)</span></span></dt>
 <dd>Which houses items are affected by this super weapon. You can combine multiple
-values by comma. <cite>team</cite> equals <cite>owner,allies</cite>, and <cite>all</cite>
+values by comma. <cite>team</cite> equals <cite>owner,allies</cite>, <cite>others</cite> equals <cite>allies,enemies</cite>, and <cite>all</cite>
 equals <cite>owner,allies,enemies</cite>. Defaults to <cite>team</cite> for the Force
 Shield, to <cite>all</cite> otherwise.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►SW.AffectsTarget=</span></code><span class="type definition"> (enumeration none|land|water|empty|infantry|units|buildings)</span></span></dt>

@@ -25,7 +25,7 @@ Common Settings
 [SuperWeapon]SW.ShowCameo=boolean
   Sets whether this super weapon will appear in the side bar. This setting is
   ignored if SW.AutoFire=no is set. Defaults to yes.
-[SuperWeapon]SW.TimerVisibility=enumeration none|owner|allies|team|enemies|all
+[SuperWeapon]SW.TimerVisibility=enumeration none|owner|allies|team|enemies|others|all
   Defines who can see the super weapon timer, if ShowTimer=yes. Observers
   are considered to be allied to all players. Defaults to all.
 [SuperWeapon]SW.Group=integer
@@ -35,9 +35,9 @@ Common Settings
 Affected Targets
 
 
-[SuperWeapon]SW.AffectsHouse=enumeration none|owner|allies|team|enemies|all
+[SuperWeapon]SW.AffectsHouse=enumeration none|owner|allies|team|enemies|others|all
   Which houses items are affected by this super weapon. You can combine multiple
-  values by comma. team equals owner,allies, and all
+  values by comma. team equals owner,allies, others equals allies,enemies, and all
   equals owner,allies,enemies. Defaults to team for the Force
   Shield, to all otherwise.
 [SuperWeapon]SW.AffectsTarget=enumeration none|land|water|empty|infantry|units|buildings
