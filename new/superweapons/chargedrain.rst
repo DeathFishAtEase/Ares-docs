@@ -14,8 +14,8 @@ only apply for super weapons with :tag:`UseChargeDrain=yes` set.
   stay active. Must not be :value:`0`. Defaults to
   :tag:`[General]ChargeToDrainRatio`.
 :tagdef:`[SuperWeapon]SW.Unstoppable=boolean`
-  Whether this super weapon can be stopped when active. Otherwise clicks on the
-  super weapon's cameo are ignored. Defaults to :value:`no`.
+  Whether this super weapon cannot be stopped when active. If set to :value:`yes`, clicks on the
+  super weapon's cameo are ignored while it is active. Defaults to :value:`no`.
 
 .. note:: Note that :tag:`UseChargeDrain` is supported for the Firewall super
   weapon only. Using it along with any other super weapon types it will lead to
