@@ -70,21 +70,38 @@ cursor without also changing the original cursors.
 + :value:`TogglePower`: used for the Toggle Power feature when toggling power
   is possible on a building. Defaults to :value:`Power`.
 + :value:`NoTogglePower`: used for the Toggle Power feature when toggling power
-  is not allowed. Defaults to :value:`Disallowed`.
+  is not allowed. Defaults to :value:`CUR_3C` (the disallowed cursor).
 + :value:`EngineerDamage`: the cursor when an Engineer will not capture a
   building due to MultiEngineer being enabled. Defaults to :value:`Detonate`.
 + :value:`InfantryHeal`: the repair cursor on allied infantry. Defaults to
   :value:`355,1,0,-1,-1,Center,Middle`.
 + :value:`UnitRepair`: the repair cursor on allied units. Defaults to
   :value:`Repair`.
-+ :value:`Tote`: used for picking up Carryall cargo. Defaults to the blue move
-  cursor.
++ :value:`Tote`: used for picking up Carryall cargo. Defaults to
+  :value:`CUR_36` (the blue move cursor).
 + :value:`TakeVehicle`: used for VehicleThief and CanDrive on capturable
   vehicles. Defaults to the :value:`Enter`.
 + :value:`Sabotage`: used for Saboteur infantry on valid target buildings.
   Defaults to the :value:`Enter`.
 + :value:`RepairTrench`: used for Engineers on trench buildings to rebuild.
   Defaults to the :value:`Repair`.
+
+.. note:: Some default cursor names do not describe their actual use in the
+  game:
+
+  + :value:`Repair` (vanilla cursor index 33) is the cursor shown when an
+    Engineer hovers over a damaged building. :value:`EngineerRepair`
+    (index 34) is the repair-mode cursor shown after activating the sidebar
+    repair button.
+  + :value:`Demolish` (index 52) is the original C4/demolition cursor. The
+    :value:`Sabotage` cursor above belongs to the Saboteur ability and defaults
+    to :value:`Enter`; it is not the original :tag:`SabotageCursor` weapon flag.
+    Use :value:`Sabotage=Demolish` to give Saboteurs the original C4 cursor
+    without changing :value:`Demolish` itself.
+  + :value:`CUR_16`, :value:`CUR_18`, :value:`CUR_1D` and similar names are
+    Ares's placeholder names for unnamed vanilla cursor slots; they are still
+    valid :tag:`[MouseCursors]` keys and are included in the default cursor
+    list.
 
 .. note:: The default cursors might change. :game:`Ares` might add more special
   cursors to differentiate actions in a later version, change the defaults of
