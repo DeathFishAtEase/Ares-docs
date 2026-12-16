@@ -119,12 +119,12 @@ weapons, armor and so on.
   like a water unit converting into an other water unit.
 
 :tagdef:`[TechnoType]Convert.Water=TechnoType`
-  The type to convert to when a unit moves onto a beach or water cell. Defaults
+  The type to convert to when a unit moves onto a beach or water cell while not on a bridge. Defaults
   to :value:`none`.
 
 :tagdef:`[TechnoType]Convert.Land=TechnoType`
   The type to convert to when a unit moves onto a cell that's neither beach nor
-  water. Defaults to :value:`none`.
+  water, or while it is on a bridge. Defaults to :value:`none`.
 
 .. versionadded:: 2.0
 
