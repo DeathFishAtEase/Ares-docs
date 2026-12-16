@@ -17,7 +17,7 @@ pods.
 Default values for general tags:
 
 :tagdef:`[SuperWeapon]SW.AITargeting=enumeration`
-  Defaults to :value:`DropPod`.
+  Defaults to :value:`ParaDrop`.
 :tagdef:`[SuperWeapon]EVA.Detected=EVA event`
   Defaults to :value:`EVA_DropPodDetected`.
 :tagdef:`[SuperWeapon]EVA.Ready=EVA event`
