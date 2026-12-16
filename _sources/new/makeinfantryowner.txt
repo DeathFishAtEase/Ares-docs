@@ -27,7 +27,7 @@ specific animations; namely those invoked by InfDeathAnim,
 DeathAnims, InfantryExplode, FlamingInfantry,
 InfantryElectrocuted, InfantryHeadPop, InfantryNuked,
 InfantryVirus, InfantryMutate, InfantryBrute, and map
-triggers. The default MakeInfantryOwner is invoker, which
+triggers, as well as damage animations selected when a projectile detonates. The default MakeInfantryOwner is invoker, which
 corresponds to a different player depending on the animation.
 
 
