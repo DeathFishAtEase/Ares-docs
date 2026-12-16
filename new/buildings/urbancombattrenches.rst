@@ -240,7 +240,7 @@ Specifying the occupants of a building
 You can now specify which infantries are allowed to enter into a building.
 
 :tagdef:`[BuildingType]CanBeOccupiedBy=list of InfantryTypes`
-  Lists the units which are allowed to enter to this building. Requires
-  :tag:`CanBeOccupied=yes` and :tag:`Occupier=yes` on the infantry.
+  Lists the units which are allowed to enter to this building. Setting this tag implies :tag:`CanBeOccupied=yes`. The infantry must also have
+  :tag:`Occupier=yes` set.
 
 .. versionadded:: 0.2
