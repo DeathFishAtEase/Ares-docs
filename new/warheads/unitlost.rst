@@ -11,7 +11,7 @@ be considered killing, this message can be suppressed for a warhead.
 
 :tagdef:`[Warhead]UnitLost.Suppress=boolean`
   Whether units killed by this warhead should not play the Unit Lost EVA
-  message. Damaging  units without killing them using this warhead will not
-  silence the message. Defaults to :value:`no`.
+  message. Damaging a target with this warhead sets the suppression flag, so a
+  later destruction, even by another source, is also silenced. Defaults to :value:`no`.
 
 .. versionadded:: 0.C
