@@ -30,7 +30,7 @@ customized. See ....
   damaging the vehicle itself. The first passenger matching the vehicle's
   Operator is considered the driver. All other passengers will be
   ejected. Defaults to no.
-[Warhead]KillDriver.Owner=enumeration - civilian,special,neutral
+[Warhead]KillDriver.Owner=enumeration - invoker,killer,victim,civilian,special,neutral
   Specifies the house the units are assigned to. Defaults to special.
 [Warhead]KillDriver.KillBelowPercent=float
   Specifies the percentage of health a unit cannot exceed to have its driver
