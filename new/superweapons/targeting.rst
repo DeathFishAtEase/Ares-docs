@@ -54,7 +54,7 @@ These settings only apply to human players.
   Whether or not this super weapon is allowed to fire into an unexplored area of
   the map. Default is :value:`yes`.
 
-:tagdef:`[SuperWeapon]SW.RequiresTarget=enumeration none|land|water|empty|infantry|units|buildings`
+:tagdef:`[SuperWeapon]SW.RequiresTarget=enumeration none|land|water|empty|infantry|units|buildings|all`
   Which items this super weapon can fire at. Hovering above an allowed item will
   show the :tag:`Cursor`, otherwise the player gets the :tag:`NoCursor` and it
   is not possible to launch the super weapon. For an example see
