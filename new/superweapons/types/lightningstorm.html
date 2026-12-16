@@ -119,12 +119,12 @@ Values of 0 or lower will disable direct hits. Clouds created by this
 mechanism are never subject to separation rules (see below). Defaults to
 <span><code class="docutils literal"><span class="pre">[General]►LightningHitDelay</span></code></span>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►Lightning.ScatterDelay=</span></code><span class="type definition"> (integer - frames)</span></span></dt>
-<dd>The number of frames between clouds getting created over a random cell in the
+<dd>The interval in frames between checks for a random strike in the
 super weapon&#8217;s range. Values of 0 or lower will disable random hits. Only
 clouds created by this mechanism are subject to separation rules (see below).
 Defaults to <span><code class="docutils literal"><span class="pre">[General]►LightningScatterDelay</span></code></span>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►Lightning.ScatterCount=</span></code><span class="type definition"> (integer)</span></span></dt>
-<dd>The number of new clouds created every <span><code class="docutils literal"><span class="pre">Lightning.ScatterDelay</span></code></span> frames.
+<dd>The maximum number of attempts to find a cell for one random cloud every <span><code class="docutils literal"><span class="pre">Lightning.ScatterDelay</span></code></span> frames.
 Values of 0 or lower will disable random hits. Defaults to <cite>1</cite>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►Lightning.Separation=</span></code><span class="type definition"> (integer - distance)</span></span></dt>
 <dd>The least number of cells between two random clouds to better distribute
