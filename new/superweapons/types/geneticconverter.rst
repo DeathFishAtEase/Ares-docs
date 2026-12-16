@@ -38,7 +38,7 @@ Genetic Mutator specific tags:
   Switches between two modes. If :value:`yes`, the Genetic Mutator will cause an
   explosion using :tag:`SW.Warhead` and :tag:`SW.Damage` without respecting any
   other Genetic Mutator specific tags. Otherwise all infantry units in range are
-  damaged using :tag:`SW.Warhead` and :tag:`SW.Damage`, verses and immunities
+  damaged using :tag:`SW.Warhead` and an amount equal to each infantry's :tag:`Strength`; verses and immunities
   are respected. Defaults to :tag:`[General]MutateExplosion`.
 :tagdef:`[SuperWeapon]Mutate.IgnoreCyborg=boolean`
   Whether the Genetic Mutator will not affect infantry with :tag:`Cyborg=yes`
