@@ -61,7 +61,7 @@ minor bugs and also extend it to provide a full set of Prism networking options.
   regardless of what other tower types may be included in the network.
   -1 means no limit. Defaults to [General]►PrismSupportMax.
 
-[BuildingType]PrismForwarding.SupportModifier=float - multiplier
+[BuildingType]PrismForwarding.SupportModifier=integer - percentage
   This works in the same way as the old PrismSupportModifier - it is the
   amount of multiplier that this tower will contribute to the firing beam. The
   multiplier accumulates in a linear fashion (i.e. if there are 2 support
