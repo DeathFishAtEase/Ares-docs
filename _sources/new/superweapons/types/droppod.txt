@@ -17,7 +17,7 @@ pods.
 Default values for general tags:
 
 [SuperWeapon]SW.AITargeting=enumeration
-  Defaults to DropPod.
+  Defaults to ParaDrop.
 [SuperWeapon]EVA.Detected=EVA event
   Defaults to EVA_DropPodDetected.
 [SuperWeapon]EVA.Ready=EVA event
