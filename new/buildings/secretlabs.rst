@@ -19,12 +19,12 @@ This logic has been extended with the following 'per building' flags.
 :tag:`SecretLab=yes` must be set on the building before it will be treated as a
 Secret Lab and so allow these flags to be considered.
 
-:tagdef:`[Building]SecretLab.PossibleBoons=list of TechnoTypes`
+:tagdef:`[BuildingType]SecretLab.PossibleBoons=list of TechnoTypes`
   Specifies all the buildings, vehicles, infantry and aircraft that this
   particular building could potentially award as a secret lab boon. Defaults to
   all items from :tag:`[General]SecretInfantry`, :tag:`[General]SecretUnits`
   and :tag:`[General]SecretBuildings`.
-:tagdef:`[Building]SecretLab.GenerateOnCapture=boolean`
+:tagdef:`[BuildingType]SecretLab.GenerateOnCapture=boolean`
   Whether the Secret Lab shall re-pick the boon to be offered every time the
   building is captured by or assigned to a :tag:`MultiplayPassive=no` country.
   Otherwise, the boon is picked only once, the first time it is assigned to such
