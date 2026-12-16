@@ -40,10 +40,10 @@ The following tags define the defaults for the Drop Pod super weapons. The tags
 do not default to meaningful values, but the values Firestorm uses are
 given here for reference.
 
-[General]DropPodTypes=list of InfantryTypes
+[General]DropPodTypes=list of TechnoTypes
   The types to randomly choose from when spawning units for the Drop Pod super
   weapon. Each type has an equal chance of being selected. You can add types
-  more than once. Only infantry is supported. Defaults to none,
+  more than once. Building types are not supported. Defaults to none,
   Firestorm uses an equivalent E1,E2.
 [General]DropPodMinimum=integer
   The minimum number of Drop Pods being created. Defaults to 0,
