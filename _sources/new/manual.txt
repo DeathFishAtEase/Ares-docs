@@ -76,8 +76,8 @@ guard mode by clicking. This prevents infantry with negative damage weapons to
 have deploy ability. Ares adds a tag to turn this feature off.
 
 [InfantryType]NoSelfGuardArea=boolean
-  Whether infantry units with negative damage weapons get the guard area cursor
-  on themselves. If no, the guard area cursor will not take precedence,
+  Whether infantry units with negative damage weapons are prevented from getting the guard area cursor
+  on themselves. If yes, the guard area cursor will not take precedence,
   allowing other cursors like the deploy cursor to be shown. Defaults to
   no.
 
