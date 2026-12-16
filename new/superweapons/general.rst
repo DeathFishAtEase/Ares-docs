@@ -40,7 +40,7 @@ Affected Targets
   values by comma. :value:`team` equals :value:`owner,allies`, :value:`others` equals :value:`allies,enemies`, and :value:`all`
   equals :value:`owner,allies,enemies`. Defaults to :value:`team` for the Force
   Shield, to :value:`all` otherwise.
-:tagdef:`[SuperWeapon]SW.AffectsTarget=enumeration none|land|water|empty|infantry|units|buildings`
+:tagdef:`[SuperWeapon]SW.AffectsTarget=enumeration none|land|water|empty|infantry|units|buildings|all`
   Which items are allowed to be affected by this super weapon. You can combine
   multiple values by comma. If you don't specify either land or water, both will
   be allowed. If you don't specify any of the other values, everything can be
