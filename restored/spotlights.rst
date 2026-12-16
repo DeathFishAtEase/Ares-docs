@@ -29,11 +29,11 @@ burrowed, though.
 :tagdef:`[TechnoType]Spotlight.Distance=integer - leptons`
   The number of leptons ahead of the unit where the spotlight will reach the
   ground. Defaults to :value:`1024`.
-:tagdef:`[TechnoType]Spotlight.AttachedTo=enumeration - one of body|turret`
+:tagdef:`[TechnoType]Spotlight.AttachedTo=enumeration - one of body|turret|barrel`
   The part of the unit that the spotlight will align to in regards to facing. If
   set to :value:`body` then the spotlight will be pointed in the direction the
   unit's body is facing, if set to :value:`turret` then the spotlight will be
-  pointed in the direction the unit's turret is facing. Does not work on
+  pointed in the direction the unit's turret is facing. :value:`barrel` behaves the same as :value:`turret`. Does not work on
   :type:`BuildingTypes`. Defaults to :value:`body`.
 :tagdef:`[TechnoType]Spotlight.DisableRed=boolean`
   If set to :value:`yes` then the spotlight will not emit any red light.
