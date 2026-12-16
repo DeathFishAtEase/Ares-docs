@@ -21,9 +21,9 @@ is grayed out.
   UseChargeDrain=yes super weapon is active. Use a negative number to
   subtract credits. Defaults to 0.
 [SuperWeapon]Money.DrainDelay=integer - frames
-  After this many frames the credits defined in Money.DrainAmount= are
-  added to the firing player's account when a UseChargeDrain=yes super
-  weapon is active. Defaults to 0.
+  While a UseChargeDrain=yes super weapon is draining, Money.DrainAmount is
+  applied whenever the remaining time in frames is a positive multiple of this value.
+  Values of 0 or less disable these transactions. Defaults to 0.
 
  0.1
  0.4

@@ -94,9 +94,9 @@ weapon is fired. Use a negative number to subtract credits. Defaults to
 <span><code class="docutils literal"><span class="pre">UseChargeDrain=yes</span></code></span> super weapon is active. Use a negative number to
 subtract credits. Defaults to <cite>0</cite>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[SuperWeapon]►Money.DrainDelay=</span></code><span class="type definition"> (integer - frames)</span></span></dt>
-<dd>After this many frames the credits defined in <span><code class="docutils literal"><span class="pre">Money.DrainAmount=</span></code></span> are
-added to the firing player&#8217;s account when a <span><code class="docutils literal"><span class="pre">UseChargeDrain=yes</span></code></span> super
-weapon is active. Defaults to <cite>0</cite>.</dd>
+<dd>While a <span><code class="docutils literal"><span class="pre">UseChargeDrain=yes</span></code></span> super weapon is draining, <span><code class="docutils literal"><span class="pre">Money.DrainAmount</span></code></span> is
+applied whenever the remaining time in frames is a positive multiple of this value.
+Values of 0 or less disable these transactions. Defaults to <cite>0</cite>.</dd>
 </dl>
 <div class="versionadded">
 <p><span class="versionmodified">New in version 0.1.</span></p>
