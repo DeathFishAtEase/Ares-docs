@@ -28,8 +28,8 @@ Nuclear missile specific tags:
   SW.Damage and SW.Warhead aren't set. Defaults to
   NukePayload.
 
-   The weapon used as Nuke.Payload has to be put into the
-    WeaponTypes section. The Weedguy hack will not work.
+   The weapon used as Nuke.Payload does not have to be listed
+    in the WeaponTypes section. If no existing weapon type has that ID, a new one is allocated automatically.
 [SuperWeapon]Nuke.TakeOff=Animation
   The Animation played on the missile silo when the missile is launched.
   Defaults to [General]►NukeTakeOff.
