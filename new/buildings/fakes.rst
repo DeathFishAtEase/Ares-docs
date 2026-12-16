@@ -10,9 +10,9 @@ counterparts but are weaker and serve no function. Their mere purpose is to
 hide the location of the real buildings.
 
 Fakes show the string defined by :value:`TXT_FAKE` when selected by the owning
-player and its allies, and also by enemies if they infiltrated the building and
+player, its allies or observers, and also by enemies if they infiltrated the building and
 it has the :ref:`Reveal Production Spy Effect <spybehavior-revealproduction>`
-enabled.
+enabled. A production cameo, when shown, replaces this text.
 
 :tagdef:`[BuildingType]Fake=boolean`
   Whether this building is considered a fake. Defaults to :value:`no`.
