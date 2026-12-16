@@ -29,7 +29,7 @@ Default values for general tags:
   for ForceShield, to all otherwise.
 [SuperWeapon]SW.RequiresTarget=enumeration
   Specifies which types the protection can be fired upon. Defaults to
-  buildings for ForceShield, to all otherwise.
+  buildings for ForceShield, to none (no restriction) otherwise.
 [SuperWeapon]SW.RequiresHouse=enumeration
   Defaults to team for ForceShield, to none
   otherwise.
