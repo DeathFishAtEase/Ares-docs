@@ -28,8 +28,8 @@ Nuclear missile specific tags:
   :tag:`SW.Damage` and :tag:`SW.Warhead` aren't set. Defaults to
   :value:`NukePayload`.
 
-  .. note:: The weapon used as :tag:`Nuke.Payload` has to be put into the
-    :tag:`WeaponTypes` section. The Weedguy hack will not work.
+  .. note:: The weapon used as :tag:`Nuke.Payload` does not have to be listed
+    in the :tag:`WeaponTypes` section. If no existing weapon type has that ID, a new one is allocated automatically.
 :tagdef:`[SuperWeapon]Nuke.TakeOff=Animation`
   The Animation played on the missile silo when the missile is launched.
   Defaults to :tag:`[General]NukeTakeOff`.
