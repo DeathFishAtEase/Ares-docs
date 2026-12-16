@@ -145,11 +145,11 @@ Ares. The first set is for converting a building to rubble:
   Whether the building should just disappear instead of being converted to
   rubble. Overrides Rubble.Destroyed. Defaults to no.
 
-[BuildingType]Rubble.Destroyed.Owner=enumeration default|civilian|special|neutral
+[BuildingType]Rubble.Destroyed.Owner=enumeration default|invoker|killer|victim|civilian|special|neutral|random
   The country the destroyed building will belong to. default is the
   current owner, civilian is the first country from the side called
   Civilian, special and neutral are the countries
-  named Special and Neutral respectively. Defaults to
+  named Special and Neutral respectively. invoker, killer and victim fall back to the current owner, and random picks a random country. Defaults to
   default.
 
 [BuildingType]Rubble.Destroyed.Strength=integer
@@ -174,11 +174,11 @@ the first set:
   Whether the building should just disappear instead of being recovered when an
   Engineer enters. Overrides Rubble.Intact. Defaults to no.
 
-[BuildingType]Rubble.Intact.Owner=enumeration default|civilian|special|neutral
+[BuildingType]Rubble.Intact.Owner=enumeration default|invoker|killer|victim|civilian|special|neutral|random
   The country the recovered building will belong to. default is the
   current owner, civilian is the first country from the side called
   Civilian, special and neutral are the countries
-  named Special and Neutral respectively. Defaults to
+  named Special and Neutral respectively. invoker, killer and victim fall back to the current owner, and random picks a random country. Defaults to
   default.
 
 [BuildingType]Rubble.Intact.Strength=integer

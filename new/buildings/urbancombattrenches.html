@@ -207,11 +207,11 @@ indirectly over one or more other <span class="type docutils literal">BuildingTy
 <dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►Rubble.Destroyed.Remove=</span></code><span class="type definition"> (boolean)</span></span></dt>
 <dd>Whether the building should just disappear instead of being converted to
 rubble. Overrides <span><code class="docutils literal"><span class="pre">Rubble.Destroyed</span></code></span>. Defaults to <cite>no</cite>.</dd>
-<dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►Rubble.Destroyed.Owner=</span></code><span class="type definition"> (enumeration default|civilian|special|neutral)</span></span></dt>
+<dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►Rubble.Destroyed.Owner=</span></code><span class="type definition"> (enumeration default|invoker|killer|victim|civilian|special|neutral|random)</span></span></dt>
 <dd>The country the destroyed building will belong to. <cite>default</cite> is the
 current owner, <cite>civilian</cite> is the first country from the side called
 <cite>Civilian</cite>, <cite>special</cite> and <cite>neutral</cite> are the countries
-named <cite>Special</cite> and <cite>Neutral</cite> respectively. Defaults to
+named <cite>Special</cite> and <cite>Neutral</cite> respectively. <cite>invoker</cite>, <cite>killer</cite> and <cite>victim</cite> fall back to the current owner, and <cite>random</cite> picks a random country. Defaults to
 <cite>default</cite>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►Rubble.Destroyed.Strength=</span></code><span class="type definition"> (integer)</span></span></dt>
 <dd>The health the rubble building is created with. Positive values up to
@@ -232,11 +232,11 @@ into when it is repaired. The repaired building will be created with 1%
 <dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►Rubble.Intact.Remove=</span></code><span class="type definition"> (boolean)</span></span></dt>
 <dd>Whether the building should just disappear instead of being recovered when an
 Engineer enters. Overrides <span><code class="docutils literal"><span class="pre">Rubble.Intact</span></code></span>. Defaults to <cite>no</cite>.</dd>
-<dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►Rubble.Intact.Owner=</span></code><span class="type definition"> (enumeration default|civilian|special|neutral)</span></span></dt>
+<dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►Rubble.Intact.Owner=</span></code><span class="type definition"> (enumeration default|invoker|killer|victim|civilian|special|neutral|random)</span></span></dt>
 <dd>The country the recovered building will belong to. <cite>default</cite> is the
 current owner, <cite>civilian</cite> is the first country from the side called
 <cite>Civilian</cite>, <cite>special</cite> and <cite>neutral</cite> are the countries
-named <cite>Special</cite> and <cite>Neutral</cite> respectively. Defaults to
+named <cite>Special</cite> and <cite>Neutral</cite> respectively. <cite>invoker</cite>, <cite>killer</cite> and <cite>victim</cite> fall back to the current owner, and <cite>random</cite> picks a random country. Defaults to
 <cite>default</cite>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[BuildingType]►Rubble.Intact.Strength=</span></code><span class="type definition"> (integer)</span></span></dt>
 <dd>The health the recovered building is created with. Positive values up to
