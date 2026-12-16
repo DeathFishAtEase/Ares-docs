@@ -42,12 +42,12 @@ Lightning Storm specific tags:
   mechanism are never subject to separation rules (see below). Defaults to
   :tag:`[General]LightningHitDelay`.
 :tagdef:`[SuperWeapon]Lightning.ScatterDelay=integer - frames`
-  The number of frames between clouds getting created over a random cell in the
+  The interval in frames between checks for a random strike in the
   super weapon's range. Values of 0 or lower will disable random hits. Only
   clouds created by this mechanism are subject to separation rules (see below).
   Defaults to :tag:`[General]LightningScatterDelay`.
 :tagdef:`[SuperWeapon]Lightning.ScatterCount=integer`
-  The number of new clouds created every :tag:`Lightning.ScatterDelay` frames.
+  The maximum number of attempts to find a cell for one random cloud every :tag:`Lightning.ScatterDelay` frames.
   Values of 0 or lower will disable random hits. Defaults to :value:`1`.
 :tagdef:`[SuperWeapon]Lightning.Separation=integer - distance`
   The least number of cells between two random clouds to better distribute
