@@ -44,7 +44,7 @@ From Airstrikes
   the designator will get the experience instead of the actual aircraft.
   Defaults to no.
 [TechnoType]Experience.AirstrikeModifier=float - multiplier
-  If Experience.FromAircraft=yes is set on the designator of an airstrike
+  If Experience.FromAirstrike=yes is set on the designator of an airstrike
   (like Boris), the experience gain is multiplied by this value. Defaults to
   100%.
 
