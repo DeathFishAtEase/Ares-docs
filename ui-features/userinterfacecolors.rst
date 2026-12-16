@@ -28,7 +28,7 @@ you'll have to define the specific :tag:`Color.Observer.*` tags.
   (yellow).
 :tagdef:`[UISettings]Color.X.Text=R,G,B`
   The text color for certain types of controls. :value:`X` can be one of
-  :tag:`Button`, :tag:`Label` (descriptions), :tag:`List`, :tag:`Checkbox`,
+  :tag:`Button`, :tag:`Radio`, :tag:`Label` (descriptions), :tag:`List`, :tag:`Checkbox`,
   :tag:`Combobox` (dropdown lists), :tag:`Observer` (dropdown lists in with
   Observer selected), :tag:`Groupbox` (frames), :tag:`Slider`, or :tag:`Edit`
   (text boxes). Defaults to :value:`238,238,238` (light grey) for
