@@ -85,5 +85,5 @@ off earlier than power consuming buildings that are not base defenses.
 
 :tagdef:`[General]TogglePowerDelay=integer - frames`
   Defines the delay between power checks. This makes AI players not respond
-  immediately to power level changes. Values less than :value:`0` deactivate
+  immediately to power level changes. Values equal to or less than :value:`0` deactivate
   this logic. Defaults to :value:`45`.
