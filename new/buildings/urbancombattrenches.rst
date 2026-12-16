@@ -145,11 +145,11 @@ Advanced Rubble is implemented in a similar way to other upgrade systems in
   Whether the building should just disappear instead of being converted to
   rubble. Overrides :tag:`Rubble.Destroyed`. Defaults to :value:`no`.
 
-:tagdef:`[BuildingType]Rubble.Destroyed.Owner=enumeration default|civilian|special|neutral`
+:tagdef:`[BuildingType]Rubble.Destroyed.Owner=enumeration default|invoker|killer|victim|civilian|special|neutral|random`
   The country the destroyed building will belong to. :value:`default` is the
   current owner, :value:`civilian` is the first country from the side called
   :value:`Civilian`, :value:`special` and :value:`neutral` are the countries
-  named :value:`Special` and :value:`Neutral` respectively. Defaults to
+  named :value:`Special` and :value:`Neutral` respectively. :value:`invoker`, :value:`killer` and :value:`victim` fall back to the current owner, and :value:`random` picks a random country. Defaults to
   :value:`default`.
 
 :tagdef:`[BuildingType]Rubble.Destroyed.Strength=integer`
@@ -174,11 +174,11 @@ the first set:
   Whether the building should just disappear instead of being recovered when an
   Engineer enters. Overrides :tag:`Rubble.Intact`. Defaults to :value:`no`.
 
-:tagdef:`[BuildingType]Rubble.Intact.Owner=enumeration default|civilian|special|neutral`
+:tagdef:`[BuildingType]Rubble.Intact.Owner=enumeration default|invoker|killer|victim|civilian|special|neutral|random`
   The country the recovered building will belong to. :value:`default` is the
   current owner, :value:`civilian` is the first country from the side called
   :value:`Civilian`, :value:`special` and :value:`neutral` are the countries
-  named :value:`Special` and :value:`Neutral` respectively. Defaults to
+  named :value:`Special` and :value:`Neutral` respectively. :value:`invoker`, :value:`killer` and :value:`victim` fall back to the current owner, and :value:`random` picks a random country. Defaults to
   :value:`default`.
 
 :tagdef:`[BuildingType]Rubble.Intact.Strength=integer`
