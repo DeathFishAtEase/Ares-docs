@@ -252,7 +252,7 @@ Other changes:
 
   The Unit Delivery super weapon uses a new placing method. Compared to previous
   versions, unit and buildings are placed more random now. Delivered objects are
-  put on guard, area guard or hunt mission.
+  put on a guard or hunt mission.
 
   Force Shield no longer considers buildings with :tag:`ForceShield.Modifier`
   less than or equal to :value:`0.0` eligible targets.
@@ -382,7 +382,7 @@ Other changes:
   to other types, and to not reset data unexpectedly.
 
   The Unit Delivery super weapon has been reworked. It now allows placing units
-  on ore, and delivered objects are put on guard, area guard or hunt mission.
+  on ore, and delivered objects are put on a guard or hunt mission.
   The option to skip the buildup animations has been deprecated, because it
   never worked correctly.
 
