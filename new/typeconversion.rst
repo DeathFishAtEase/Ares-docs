@@ -19,7 +19,7 @@ or a parasite weapon cannot gain such by changing the type.
 
 The following are fully supported:
 
-+ changing :tag:`Strength` will keep the units health the same
++ changing :tag:`Strength` will keep the unit's health percentage the same
 + changing :tag:`Armor`
 + Ammo is reduced if new type has less :tag:`Ammo`
 + :tag:`Cloakable` is applied again
