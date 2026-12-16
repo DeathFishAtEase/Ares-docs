@@ -253,7 +253,7 @@ Sabotage
 
 :tagdef:`[BuildingType]SpyEffect.SabotageDelay=integer - frames`
   The number of frames after which the building will be demolished as if C4 had
-  been planted. If negative, :tag:`[CombatDamage]C4Delay` is used. Use
+  been planted. If negative, :tag:`[General]C4Delay` is used. Use
   :value:`0` to disable. Defaults to :value:`0`.
 
 .. versionadded:: 0.E
