@@ -21,9 +21,9 @@ is grayed out.
   :tag:`UseChargeDrain=yes` super weapon is active. Use a negative number to
   subtract credits. Defaults to :value:`0`.
 :tagdef:`[SuperWeapon]Money.DrainDelay=integer - frames`
-  After this many frames the credits defined in :tag:`Money.DrainAmount=` are
-  added to the firing player's account when a :tag:`UseChargeDrain=yes` super
-  weapon is active. Defaults to :value:`0`.
+  While a :tag:`UseChargeDrain=yes` super weapon is draining, :tag:`Money.DrainAmount` is
+  applied whenever the remaining time in frames is a positive multiple of this value.
+  Values of 0 or less disable these transactions. Defaults to :value:`0`.
 
 .. versionadded:: 0.1
 .. versionchanged:: 0.4
