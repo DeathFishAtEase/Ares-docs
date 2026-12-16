@@ -29,11 +29,11 @@ burrowed, though.
 [TechnoType]Spotlight.Distance=integer - leptons
   The number of leptons ahead of the unit where the spotlight will reach the
   ground. Defaults to 1024.
-[TechnoType]Spotlight.AttachedTo=enumeration - one of body|turret
+[TechnoType]Spotlight.AttachedTo=enumeration - one of body|turret|barrel
   The part of the unit that the spotlight will align to in regards to facing. If
   set to body then the spotlight will be pointed in the direction the
   unit's body is facing, if set to turret then the spotlight will be
-  pointed in the direction the unit's turret is facing. Does not work on
+  pointed in the direction the unit's turret is facing. barrel behaves the same as turret. Does not work on
   BuildingTypes. Defaults to body.
 [TechnoType]Spotlight.DisableRed=boolean
   If set to yes then the spotlight will not emit any red light.

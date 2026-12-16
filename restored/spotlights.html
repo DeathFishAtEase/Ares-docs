@@ -98,11 +98,11 @@ be generated. Has to be <cite>0</cite> or greater. Defaults to <cite>430</cite>.
 <dt><span><code class="definition docutils literal"><span class="pre">[TechnoType]►Spotlight.Distance=</span></code><span class="type definition"> (integer - leptons)</span></span></dt>
 <dd>The number of leptons ahead of the unit where the spotlight will reach the
 ground. Defaults to <cite>1024</cite>.</dd>
-<dt><span><code class="definition docutils literal"><span class="pre">[TechnoType]►Spotlight.AttachedTo=</span></code><span class="type definition"> (enumeration - one of body|turret)</span></span></dt>
+<dt><span><code class="definition docutils literal"><span class="pre">[TechnoType]►Spotlight.AttachedTo=</span></code><span class="type definition"> (enumeration - one of body|turret|barrel)</span></span></dt>
 <dd>The part of the unit that the spotlight will align to in regards to facing. If
 set to <cite>body</cite> then the spotlight will be pointed in the direction the
 unit&#8217;s body is facing, if set to <cite>turret</cite> then the spotlight will be
-pointed in the direction the unit&#8217;s turret is facing. Does not work on
+pointed in the direction the unit&#8217;s turret is facing. <cite>barrel</cite> behaves the same as <cite>turret</cite>. Does not work on
 <span class="type docutils literal">BuildingTypes</span>. Defaults to <cite>body</cite>.</dd>
 <dt><span><code class="definition docutils literal"><span class="pre">[TechnoType]►Spotlight.DisableRed=</span></code><span class="type definition"> (boolean)</span></span></dt>
 <dd>If set to <cite>yes</cite> then the spotlight will not emit any red light.
