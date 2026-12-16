@@ -64,7 +64,7 @@ These settings only apply to human players.
     \ :tag:`SW.AffectsTarget=` are set to mutually exclusive values not allowing
     the super weapon to affect anything.
 
-:tagdef:`[SuperWeapon]SW.RequiresHouse=enumeration none|owner|allies|team|enemies|all`
+:tagdef:`[SuperWeapon]SW.RequiresHouse=enumeration none|owner|allies|team|enemies|others|all`
   Which house's items this super weapon can fire at.
 
 .. versionadded:: 0.2
