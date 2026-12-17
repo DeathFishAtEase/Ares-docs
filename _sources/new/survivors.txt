@@ -31,8 +31,9 @@ Units and Buildings
 
 [TechnoType]Crew.TechnicianChance=integer - percent between 0 and 100
   The chance the owning side's Technician is spawned instead of an
-  ordinary crew member. Defaults to 15 for BuildingTypes with
-  Primary= set, to 0 otherwise.
+  ordinary crew member. Defaults to 15 for BuildingTypes that
+  have a current primary weapon or can fire from occupants, to 0
+  otherwise.
   
    \ Yuri's Revenge also ejects Technician from units
     with Primary= set. Previous versions of Ares did not, so the
