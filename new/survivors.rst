@@ -31,8 +31,9 @@ Units and Buildings
 
 :tagdef:`[TechnoType]Crew.TechnicianChance=integer - percent between 0 and 100`
   The chance the owning side's :tag:`Technician` is spawned instead of an
-  ordinary crew member. Defaults to :value:`15` for :type:`BuildingTypes` with
-  :tag:`Primary=` set, to :value:`0` otherwise.
+  ordinary crew member. Defaults to :value:`15` for :type:`BuildingTypes` that
+  have a current primary weapon or can fire from occupants, to :value:`0`
+  otherwise.
   
   .. note:: \ :game:`Yuri's Revenge` also ejects :tag:`Technician` from units
     with :tag:`Primary=` set. Previous versions of :game:`Ares` did not, so the
