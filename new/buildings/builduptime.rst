@@ -19,7 +19,7 @@ this does not happen anymore.
     immediately after being placed, not only after being fully constructed.
 
 :tagdef:`[BuildingType]SellTime=double - minutes`
-  Analogous to :tag:`BuildTime` when a building is sold. Defaults to
+  Analogous to :tag:`BuildupTime` when a building is sold. Defaults to
   :tag:`BuildupTime`.
 
 .. versionadded:: 0.D
