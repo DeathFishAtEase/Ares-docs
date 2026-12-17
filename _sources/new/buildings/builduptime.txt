@@ -19,7 +19,7 @@ this does not happen anymore.
     immediately after being placed, not only after being fully constructed.
 
 [BuildingType]SellTime=double - minutes
-  Analogous to BuildTime when a building is sold. Defaults to
+  Analogous to BuildupTime when a building is sold. Defaults to
   BuildupTime.
 
  0.D
