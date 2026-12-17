@@ -174,7 +174,10 @@ minor bugs and also extend it to provide a full set of Prism networking options.
 
 :tagdef:`[BuildingType]PrismForwarding.EliteSupportWeapon=weapon`
   If the tower becomes elite then the support beam will get its properties from
-  this weapon. Defaults to :tag:`PrismForwarding.SupportWeapon`.
+  this weapon. Does not default to :tag:`PrismForwarding.SupportWeapon`; if not
+  set, the Ares default support-beam settings apply (the same ones used when no
+  support weapon is specified, not the original game's :tag:`Secondary`-weapon
+  behaviour).
 
 
 .. index:: Prism; Support Beams
