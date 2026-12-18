@@ -6,8 +6,8 @@ Permanent Mind-Control
 
 
 [Warhead]MindControl.Permanent=boolean
-  If the warhead has MindControl.Permanent=yes set as well as
-  MindControl=yes set then the mind-control will be permanent.
+  If the warhead has MindControl.Permanent=yes set, the mind-control
+  effect of the warhead will be permanent.
 
  0.1
 
