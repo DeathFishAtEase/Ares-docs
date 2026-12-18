@@ -6,8 +6,8 @@ Permanent Mind-Control
 ``````````````````````
 
 :tagdef:`[Warhead]MindControl.Permanent=boolean`
-  If the warhead has :tag:`MindControl.Permanent=yes` set as well as
-  :tag:`MindControl=yes` set then the mind-control will be permanent.
+  If the warhead has :tag:`MindControl.Permanent=yes` set, the mind-control
+  effect of the warhead will be permanent.
 
 .. versionadded:: 0.1
 
